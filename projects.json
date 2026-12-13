@@ -9,22 +9,59 @@
   },
   "projects": {
     "estateone": {
-      "aliases": ["Planning IFM", "EstateOne", "EstateOne iFM", "Neivio", "estateone-command-centre", "Command Centre", "Notice Board"],
-      "git": { "host": "github", "repo": "oskcharles/estateone-command-centre", "pushToMainDeploys": true },
-      "drive": { "provider": "google-drive", "account": "osk.charles@gmail.com", "path": "Claude/04 Condo FM", "folderId": "1TxFMCd8aXdMEZVCMQKKKKZ1NOvEYDECR" },
+      "aliases": [
+        "Planning IFM",
+        "EstateOne",
+        "EstateOne iFM",
+        "Neivio",
+        "estateone-command-centre",
+        "Command Centre",
+        "Notice Board"
+      ],
+      "git": {
+        "host": "github",
+        "repo": "oskcharles/estateone-command-centre",
+        "pushToMainDeploys": true
+      },
+      "drive": {
+        "provider": "google-drive",
+        "account": "osk.charles@gmail.com",
+        "path": "Claude/04 Condo FM",
+        "folderId": "1TxFMCd8aXdMEZVCMQKKKKZ1NOvEYDECR"
+      },
       "local": null,
       "notes": "Code and specs in git. Decks, PRDs, business docs in Drive."
     },
     "mindywongsg": {
-      "aliases": ["mindywongsg.com", "Mindy Wong Property Website", "Mindy website"],
-      "git": { "host": "github", "repo": "oskcharles/mindywongsg", "pushToMainDeploys": true },
-      "drive": { "provider": "google-drive", "account": "osk.charles@gmail.com", "path": "Claude/02 Property", "folderId": "1FzU7hCfQUV8XXDhA4QzgLtF7pcwFAF9I" },
+      "aliases": [
+        "mindywongsg.com",
+        "Mindy Wong Property Website",
+        "Mindy website"
+      ],
+      "git": {
+        "host": "github",
+        "repo": "oskcharles/mindywongsg",
+        "pushToMainDeploys": true
+      },
+      "drive": {
+        "provider": "google-drive",
+        "account": "ofam.trader@gmail.com",
+        "path": "Claude/02 Property",
+        "folderId": "16hCRonh5rHJZE0f-06ni1Ij9CAKGxqLq"
+      },
       "local": null,
-      "notes": "Site code and property-research sources in git. Decks, docs, social images in Drive."
+      "notes": "Site code and property-research sources in git. Decks, docs, social images in the ofam.trader Drive (changed from osk.charles on 13 Dec 2026)."
     },
     "dotfiles": {
-      "aliases": ["global CLAUDE.md", "machine setup"],
-      "git": { "host": "github", "repo": "oskcharles/dotfiles", "pushToMainDeploys": false },
+      "aliases": [
+        "global CLAUDE.md",
+        "machine setup"
+      ],
+      "git": {
+        "host": "github",
+        "repo": "oskcharles/dotfiles",
+        "pushToMainDeploys": false
+      },
       "drive": null,
       "local": null,
       "notes": "This file lives here."
