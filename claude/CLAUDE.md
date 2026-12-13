@@ -16,6 +16,12 @@ Project-specific rules live in each repo's own CLAUDE.md.
 - Raspberry Pi 4 (8GB, Raspberry Pi OS). Remote via Raspberry Pi Connect. Has no production secrets: ship by pushing to GitHub, never deploy by hand.
 - Home router: TP-Link Omada.
 
+## Syncing between machines
+- A SessionStart hook runs `~/dotfiles/bin/sync-projects` (sh on Mac/Pi, ps1 on Windows). It fast-forwards clean repos and reports anything it couldn't. It also runs at login.
+- At the start of a session, read the hook's output. If any repo says PULLED, DIVERGED, UNPUSHED, UNCOMMITTED, "not cloned" or "could not reach GitHub", tell me in one line before doing anything else. If everything is up to date, say nothing.
+- When I say "sync oskcharles projects" (or similar), run the sync script and show its output. If a repo has unpushed or uncommitted work, offer to commit and push it. Never push to `main` without my yes: on estateone-command-centre and mindywongsg a push to `main` deploys to production.
+- Before a session ends with changes, or when I say I'm switching machines, remind me to commit and push.
+
 ## Accounts and where things go
 - GitHub: oskcharles. Code and all CLAUDE.md files live in git. Pull at start, push at end.
 - Google Drive: osk.charles@gmail.com, for deliverables only (decks, docs, PDFs, images). Folder "Claude" with 01 Content, 02 Property, 03 Hyprcool, 04 Condo FM, 05 Investing, 06 Community Advocacy, 07 Learning, 08 Decisions, _Inbox. Subfolders OK, no new top-level folders.
