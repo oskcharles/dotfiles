@@ -1,0 +1,33 @@
+{
+  "_about": "Where each project lives. One entry per project. git, drive and local are each optional: null means 'not used'. Claude asks Charles before working on any project not listed here, then adds it. Read by bin/sync-projects and by Claude.",
+  "_fields": {
+    "aliases": "Other names Charles uses for the project (Claude Project names, repo names, shorthand).",
+    "git": "null, or { repo: 'owner/name' on GitHub, host: 'github', pushToMainDeploys: true if a push to main ships to production }.",
+    "drive": "null, or { provider: 'google-drive' | 'onedrive' | 'dropbox' | 'icloud', account, path (folder path inside that drive), folderId (Google Drive only, optional) }.",
+    "local": "null, or a folder path for work kept only on this machine's disk (~ = home). Not synced anywhere.",
+    "notes": "Anything else about storage, e.g. 'do not save to X'."
+  },
+  "projects": {
+    "estateone": {
+      "aliases": ["Planning IFM", "EstateOne", "EstateOne iFM", "Neivio", "estateone-command-centre", "Command Centre", "Notice Board"],
+      "git": { "host": "github", "repo": "oskcharles/estateone-command-centre", "pushToMainDeploys": true },
+      "drive": { "provider": "google-drive", "account": "osk.charles@gmail.com", "path": "Claude/04 Condo FM", "folderId": "1TxFMCd8aXdMEZVCMQKKKKZ1NOvEYDECR" },
+      "local": null,
+      "notes": "Code and specs in git. Decks, PRDs, business docs in Drive."
+    },
+    "mindywongsg": {
+      "aliases": ["mindywongsg.com", "Mindy Wong Property Website", "Mindy website"],
+      "git": { "host": "github", "repo": "oskcharles/mindywongsg", "pushToMainDeploys": true },
+      "drive": { "provider": "google-drive", "account": "osk.charles@gmail.com", "path": "Claude/02 Property", "folderId": "1FzU7hCfQUV8XXDhA4QzgLtF7pcwFAF9I" },
+      "local": null,
+      "notes": "Site code and property-research sources in git. Decks, docs, social images in Drive."
+    },
+    "dotfiles": {
+      "aliases": ["global CLAUDE.md", "machine setup"],
+      "git": { "host": "github", "repo": "oskcharles/dotfiles", "pushToMainDeploys": false },
+      "drive": null,
+      "local": null,
+      "notes": "This file lives here."
+    }
+  }
+}

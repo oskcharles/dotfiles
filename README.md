@@ -2,8 +2,9 @@
 
 Charles's machine setup: global Claude Code instructions and project sync.
 
+- `projects.json` — where each project lives: its git repo, cloud drive (provider, account, folder) and/or local folder, each optional. Claude asks before working on any project not listed, then adds it.
 - `claude/CLAUDE.md` — global rules for every Claude Code session.
-- `bin/sync-projects.sh` / `.ps1` — pulls dotfiles, estateone-command-centre and mindywongsg if they're clean; reports unpushed, uncommitted or diverged work. Never pushes, never discards.
+- `bin/sync-projects.sh` / `.ps1` — pulls every git repo in `projects.json` that's clean; reports unpushed, uncommitted or diverged work. Never pushes, never discards.
 - `setup.sh` — Mac, Raspberry Pi, Linux.
 - `setup.ps1` — Windows (no admin needed).
 
@@ -27,7 +28,11 @@ Setup does three things, and is safe to re-run:
 2. Adds a SessionStart hook to `~/.claude/settings.json` (backed up, other settings kept) so every Claude Code session starts with a sync.
 3. Runs the same sync at login: LaunchAgent on Mac, crontab `@reboot` on Pi, Startup folder on Windows. Log: `~/.claude/sync-projects.log`.
 
-The sync looks for repos in `~`, `~/Code`, `~/Documents/Code`, `~/Documents/@Web Sites`, `~/Documents` and `~/Projects`. Add more in the `REPOS` / `ROOTS` lists at the top of the sync script.
+The sync covers every project in `projects.json` that has a git repo, and looks for its folder in `~`, `~/Code`, `~/Documents/Code`, `~/Documents/@Web Sites`, `~/Documents` and `~/Projects` (edit `ROOTS` in the sync script to add more). Drive-only and local-only projects aren't touched: Drive for desktop syncs those folders itself.
+
+## Add or change a project
+
+Edit `projects.json` (or just tell Claude), commit, push.
 
 ## Manual sync
 
