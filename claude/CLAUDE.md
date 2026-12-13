@@ -21,6 +21,7 @@ Every project can use its own git repo, its own cloud drive and/or a local folde
 
 **Before working on any project**, work out which project it is (repo name, folder, or what I call it) and find it in `projects.json`, including `aliases`.
 - **Found:** use exactly what it says. Code to its git repo; deliverables to its drive account and path; local-only work stays in its local folder. Don't fall back to other accounts.
+- **Saving to a drive:** if the entry has `drive.localSync` for this machine (mac / windows / linux), copy the file into that folder and let the drive app upload it. Prefer this over API uploads. If it's null for this machine, ask me once for the path and add it.
 - **Not found, or an entry is missing a decision:** stop and ask me before doing the work. Ask all three at once:
   1. Git: which repo (owner/name, existing or new), or none?
   2. Cloud drive: which provider, account and folder, or none?

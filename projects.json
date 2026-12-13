@@ -3,7 +3,7 @@
   "_fields": {
     "aliases": "Other names Charles uses for the project (Claude Project names, repo names, shorthand).",
     "git": "null, or { repo: 'owner/name' on GitHub, host: 'github', pushToMainDeploys: true if a push to main ships to production }.",
-    "drive": "null, or { provider: 'google-drive' | 'onedrive' | 'dropbox' | 'icloud', account, path (folder path inside that drive), folderId (Google Drive only, optional) }.",
+    "drive": "null, or { provider: 'google-drive' | 'onedrive' | 'dropbox' | 'icloud', account, path (folder path inside that drive), folderId (Google Drive only, optional) }. Optional localSync: { mac, windows, linux } = the drive's synced folder on each machine for this project. When set for the current machine, save by copying into it (Drive for desktop uploads it); null = not checked yet, ask the first time.",
     "local": "null, or a folder path for work kept only on this machine's disk (~ = home). Not synced anywhere.",
     "notes": "Anything else about storage, e.g. 'do not save to X'."
   },
@@ -47,7 +47,12 @@
         "provider": "google-drive",
         "account": "ofam.trader@gmail.com",
         "path": "Claude/02 Property",
-        "folderId": "16hCRonh5rHJZE0f-06ni1Ij9CAKGxqLq"
+        "folderId": "16hCRonh5rHJZE0f-06ni1Ij9CAKGxqLq",
+        "localSync": {
+          "mac": "~/Library/CloudStorage/GoogleDrive-ofam.trader@gmail.com/My Drive/Claude/02 Property",
+          "windows": null,
+          "linux": null
+        }
       },
       "local": null,
       "notes": "Site code and property-research sources in git. Decks, docs, social images in the ofam.trader Drive (changed from osk.charles on 13 Dec 2026)."
