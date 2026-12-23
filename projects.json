@@ -8,19 +8,17 @@
     "notes": "Anything else about storage, e.g. 'do not save to X'."
   },
   "projects": {
-    "estateone": {
+    "neivio": {
       "aliases": [
-        "Planning IFM",
-        "EstateOne",
-        "EstateOne iFM",
         "Neivio",
-        "estateone-command-centre",
+        "neivio-pitch",
+        "Building Neivio",
         "Command Centre",
         "Notice Board"
       ],
       "git": {
         "host": "github",
-        "repo": "oskcharles/estateone-command-centre",
+        "repo": "oskcharles/neivio",
         "pushToMainDeploys": true
       },
       "drive": {
